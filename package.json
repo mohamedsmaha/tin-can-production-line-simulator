@@ -1,0 +1,19 @@
+{
+  "name": "v8-tin-can-line",
+  "version": "8.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tin-can production line simulation (V8): scenario generation, hourly simulation, validation and the machine database workbook",
+  "scripts": {
+    "start": "node main.ts",
+    "test": "node tests/scenario_tests.ts",
+    "fuzz": "node tests/fuzz.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "jszip": "^3.10.1"
+  }
+}
