@@ -2,4 +2,3 @@ node_modules/
 output/
 *.log
 .DS_Store
-Templates/TinCan-ready-with-macros.xlsm

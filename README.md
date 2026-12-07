@@ -43,10 +43,8 @@ The run adds `Failure_Log` (the 33rd table) and writes the `Line Summary` and
 
 ## Running it
 
-**Before anything else:** the run needs the workbook template
-`Templates/TinCan-ready-with-macros.xlsm`. It is **not** in this repository - put your copy of
-the template in a `Templates/` folder at the root of the project (the code reads it and writes
-the database tables into a copy of it).
+The run needs the workbook template `Templates/TinCan-ready-with-macros.xlsm`, which ships in
+this repository: the code reads it and writes the database tables into a copy of it.
 
 Node.js 22.18 or newer - the code runs TypeScript directly, there is no build step.
 
@@ -88,6 +86,5 @@ integrity of the produced workbook.
 ## Notes
 
 - `output/`, `node_modules/` and log files are git-ignored.
-- The workbook template `Templates/TinCan-ready-with-macros.xlsm` is required to run the
-  project but is not part of this repository: without it the script stops before it writes
-  anything. It is the workbook the tables are written into.
+- `Templates/TinCan-ready-with-macros.xlsm` is the workbook the tables are written into. It is
+  required to run the project and it is part of this repository.
